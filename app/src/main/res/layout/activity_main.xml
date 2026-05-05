@@ -1,0 +1,23 @@
+<TableLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <TableRow>
+        <TextView android:text="Nama"/>
+        <TextView android:text=": Arini"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView android:text="Nim"/>
+        <TextView android:text=": Ti1024104"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView android:text="Kelas"/>
+        <TextView android:text=": TI11c"/>
+    </TableRow>
+
+</TableLayout>
